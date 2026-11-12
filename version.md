@@ -1,6 +1,6 @@
 # Hoja: historial de versiones
 
-## Versión 1.8 · Base de alimentos latinoamericana e internacional
+## Versión 1.8 · Base de alimentos latina e internacional
 
 Objetivo: que la base sirva para lo que se come en Colombia, México y el resto de Latinoamérica, y para la comida rápida y las cocinas que se encuentran en cualquier ciudad. Cada alimento se encuentra por los nombres que usa cada país.
 
