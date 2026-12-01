@@ -1,5 +1,28 @@
 # Hoja: historial de versiones
 
+## Versión 1.9 · La app en inglés
+
+Objetivo: que la app se pueda usar entera en inglés, con la base de alimentos traducida, y que cada persona elija el idioma en Ajustes.
+
+### Idioma
+- **Ajustes > Idioma · Language** (primera tarjeta): Español o English. Al cambiarlo, la app se recarga en el idioma elegido.
+- Quien ya usaba la app sigue en español. Una instalación nueva empieza en el idioma del teléfono: español si el teléfono está en español y, si no, inglés.
+- Toda la interfaz está traducida: Hoy, cierre del día, buscador, cantidades, editor de alimentos, escáner, comidas guardadas, Resumen (día, semana, mes e historial), Alimentos, Ajustes, avisos y mensajes de error.
+- Fechas y números en el formato de cada idioma: "mar 1 dic" y "1.234,5" en español; "Tue Dec 1" y "1,234.5" en inglés.
+- La nota final de Ajustes dice "Using version 1.9 of the app" en inglés.
+
+### Base de alimentos en inglés
+- **Los 3.968 alimentos tienen nombre en inglés**, y sus porciones también ("1 huevo M" pasa a "1 egg M"). Los platos típicos conservan su nombre con una aclaración: "Ajiaco (chicken and potato soup)", "Arepa de choclo" pasa a "Sweet corn arepa (arepa de choclo)".
+- En inglés, los nombres regionales en español de un mismo alimento (Frijoles, Fríjoles, Caraotas, Porotos…) se muestran como un solo alimento: de 3.968 filas a 2.856 alimentos distintos.
+- En inglés también se puede buscar por el nombre en español: "pollo" encuentra "Grilled chicken breast". La ficha del alimento muestra su nombre en español.
+- Las categorías se muestran traducidas y ordenadas en el idioma de la interfaz.
+- Open Food Facts usa el nombre del producto en inglés cuando existe.
+
+### Tus datos
+- Los registros, alimentos propios y comidas guardadas no cambian. Un alimento de la base registrado en un idioma se ve en el otro al cambiar (también su porción). Los nombres que escribiste tú se respetan.
+- Las comidas del día que conservan su nombre por defecto se traducen al cambiar de idioma (Desayuno ↔ Breakfast, Almuerzo ↔ Lunch, Comida ↔ Dinner). Las que renombraste no cambian.
+- Recuperar una copia guardada en otro idioma cambia la app a ese idioma.
+
 ## Versión 1.8 · Base de alimentos latina e internacional
 
 Objetivo: que la base sirva para lo que se come en Colombia, México y el resto de Latinoamérica, y para la comida rápida y las cocinas que se encuentran en cualquier ciudad. Cada alimento se encuentra por los nombres que usa cada país.
